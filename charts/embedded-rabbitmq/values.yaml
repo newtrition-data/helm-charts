@@ -2,7 +2,7 @@ enabled: true
 
 image:
   repository: rabbitmq
-  tag: "4.3.2-management-alpine"
+  tag: "4.4.1-management-alpine@sha256:b5a3e82ef53a56a0dc58584ccc9dac4bcf475078475fe023c13ed8abe26a7aae"
   pullPolicy: IfNotPresent
 
 service:
