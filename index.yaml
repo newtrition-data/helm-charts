@@ -2,8 +2,19 @@ apiVersion: v1
 entries:
   embedded-postgresql:
   - apiVersion: v2
+    appVersion: "16.16"
+    created: "2026-12-24T09:08:57.200857+01:00"
+    description: A lightweight embedded PostgreSQL chart for review and ephemeral
+      environments
+    digest: 0689b790575135ecf74d94ca883313e102e25eda1e5a1126a2006c588a255356
+    name: embedded-postgresql
+    type: application
+    urls:
+    - https://newtrition-data.github.io/helm-charts/embedded-postgresql-0.1.1.tgz
+    version: 0.1.1
+  - apiVersion: v2
     appVersion: "16.6"
-    created: "2026-07-18T20:35:44.816371575+02:00"
+    created: "2026-12-24T09:08:57.200734+01:00"
     description: A lightweight embedded PostgreSQL chart for review and ephemeral
       environments
     digest: 0dea8a6f8560adef946c87712388777fca4f8a0f75e012f0b4d66b45459530dc
@@ -14,8 +25,18 @@ entries:
     version: 0.1.0
   embedded-rabbitmq:
   - apiVersion: v2
+    appVersion: 4.4.2
+    created: "2026-12-24T09:08:57.201182+01:00"
+    description: A lightweight embedded RabbitMQ chart for review and ephemeral environments
+    digest: c9fbfc3ae6f3d8c7f08329fffa079b552702e727cc22dc2d95de43ac5259545e
+    name: embedded-rabbitmq
+    type: application
+    urls:
+    - https://newtrition-data.github.io/helm-charts/embedded-rabbitmq-0.1.2.tgz
+    version: 0.1.2
+  - apiVersion: v2
     appVersion: 4.3.2
-    created: "2026-07-18T20:35:44.816689639+02:00"
+    created: "2026-12-24T09:08:57.201077+01:00"
     description: A lightweight embedded RabbitMQ chart for review and ephemeral environments
     digest: 1e69e3f43ffbc6ba3999c191266cefd0e352e60af3dacd22c8805989f5917c62
     name: embedded-rabbitmq
@@ -25,7 +46,7 @@ entries:
     version: 0.1.1
   - apiVersion: v2
     appVersion: 4.3.2
-    created: "2026-07-18T20:35:44.816524927+02:00"
+    created: "2026-12-24T09:08:57.200972+01:00"
     description: A lightweight embedded RabbitMQ chart for review and ephemeral environments
     digest: 49905ddd3c041d7afc6d3bfed89293d52c1e509e69ecf2ddc994597fc34f29b2
     name: embedded-rabbitmq
@@ -33,4 +54,4 @@ entries:
     urls:
     - https://newtrition-data.github.io/helm-charts/embedded-rabbitmq-0.1.0.tgz
     version: 0.1.0
-generated: "2026-07-18T20:35:44.816162669+02:00"
+generated: "2026-12-24T09:08:57.200077+01:00"
